@@ -1002,7 +1002,7 @@ impl FileAccessBuilder {
         {
             let v = plist.get_page_buffer_size()?;
             builder.page_buffer_size(v.buf_size, v.min_meta_perc, v.min_raw_perc);
-            builder.evict_on_close(plist.get_evict_on_close()?);
+            // builder.evict_on_close(plist.get_evict_on_close()?);
             builder.mdc_image_config(plist.get_mdc_image_config()?.generate_image);
         }
         builder.sieve_buf_size(plist.get_sieve_buf_size()?);
